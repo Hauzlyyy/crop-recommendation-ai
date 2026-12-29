@@ -27,3 +27,21 @@ Di VS Code, pilih Python dari `.venv/bin/python`. Saat membuka terminal baru, ja
 
 Untuk memeriksa Windows dan Ubuntu, jalankan `.\scripts\cek_windows.ps1` di PowerShell dan `bash scripts/cek_lingkungan.sh` di Ubuntu.
 
+## Modul 2a · Melatih model dengan CPU
+
+Simpan CSV dari pengajar sebagai `data/raw/crop_recommendation.csv`. Buat foldernya dengan `mkdir -p data/raw` bila belum ada.
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python scripts/baseline_cpu.py
+```
+
+Random Forest belajar dari 80% data. Sisa 20% dipakai untuk menguji prediksi. Dataset dan hasil latihan tetap di komputer.
+
+Untuk mencoba PyTorch di CPU, jalankan langkah tambahan ini.
+
+```bash
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python scripts/check_torch_cpu.py
+```

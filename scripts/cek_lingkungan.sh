@@ -17,4 +17,3 @@ python -m pip --version
 python hello.py
 git status --short
 command -v code
-

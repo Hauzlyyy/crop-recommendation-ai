@@ -6,4 +6,3 @@ wsl.exe --status
 wsl.exe --list --verbose
 code --version
 code --list-extensions | Select-String 'remote-wsl|ms-python|ms-toolsai'
-
