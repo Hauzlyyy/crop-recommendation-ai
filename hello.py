@@ -5,7 +5,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-print(f"Hello from Python on {platform.system()}!")
+di_wsl = "microsoft" in platform.release().lower()
+print("Hello from Python in Ubuntu on WSL2!" if di_wsl else f"Hello from Python on {platform.system()}!")
+print("Lokasi Python:", sys.executable)
 print("Python", platform.python_version(), "|", platform.platform())
 print("Virtual environment aktif:", sys.prefix != sys.base_prefix)
 print("Nama environment:", Path(sys.prefix).name)

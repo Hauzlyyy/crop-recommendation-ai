@@ -1,10 +1,30 @@
+# Lingkungan dan pengaturan pribadi
 .venv/
-.ipynb_checkpoints/
-__pycache__/
 .env
 .env.*
+*.key
+*.pem
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Data, laporan, dan hasil percobaan
 data/
 reports/
 models/
+laporan/
+bukti/
+pratinjau/
+*.csv
 *.joblib
 *.pkl
+*.pdf
+*.png
+*.jpg
+*.html
+*.log
+*.zip
+
