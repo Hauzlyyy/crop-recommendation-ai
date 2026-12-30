@@ -45,3 +45,13 @@ Untuk mencoba PyTorch di CPU, jalankan langkah tambahan ini.
 python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
 python scripts/check_torch_cpu.py
 ```
+
+## Latihan berikutnya
+
+Buka notebook di VS Code dan pilih Python dari `.venv`. Jalankan semua sel dari atas ke bawah. Untuk memakai berkas Python, jalankan dari folder utama proyek.
+
+### [Modul 3](notebooks/03_Loading_Data_EDA_Preprocessing.ipynb)
+
+Memeriksa data, membuat grafik, lalu melatih model awal.
+
+`python scripts/modul_3.py`
