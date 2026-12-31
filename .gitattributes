@@ -1,0 +1,2 @@
+# Bash scripts are run inside Ubuntu, including after a Windows checkout.
+*.sh text eol=lf

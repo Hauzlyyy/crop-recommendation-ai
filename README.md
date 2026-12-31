@@ -27,9 +27,19 @@ Di VS Code, pilih Python dari `.venv/bin/python`. Saat membuka terminal baru, ja
 
 Untuk memeriksa Windows dan Ubuntu, jalankan `.\scripts\cek_windows.ps1` di PowerShell dan `bash scripts/cek_lingkungan.sh` di Ubuntu.
 
-## Modul 2a · Melatih model dengan CPU
+## Menyiapkan dataset
 
 Simpan CSV dari pengajar sebagai `data/raw/crop_recommendation.csv`. Buat foldernya dengan `mkdir -p data/raw` bila belum ada.
+
+Modul 3 dan 4 memeriksa urutan serta huruf besar dan kecil pada nama kolom. Baris pertama CSV harus seperti ini.
+
+```csv
+N,P,K,temperature,humidity,ph,rainfall,label
+```
+
+Tujuh kolom pertama harus berisi angka berhingga. Kolom `label` memuat nama tanaman dari 22 kelas. Periksa juga sel kosong dan baris duplikat sebelum menjalankan latihan.
+
+## Modul 2a · Melatih model dengan CPU
 
 ```bash
 python -m pip install --upgrade pip
@@ -49,6 +59,14 @@ python scripts/check_torch_cpu.py
 ## Latihan berikutnya
 
 Buka notebook di VS Code dan pilih Python dari `.venv`. Jalankan semua sel dari atas ke bawah. Untuk memakai berkas Python, jalankan dari folder utama proyek.
+
+| Tahap | Masukan | Hasil lokal yang dipakai berikutnya |
+| --- | --- | --- |
+| [Baseline CPU](scripts/baseline_cpu.py) | CSV asli | `reports/modul_2a_predictions.csv` untuk pembanding di Modul 3 |
+| [Modul 3](scripts/modul_3.py) | CSV asli | `data/processed/train.csv`, `data/processed/test.csv`, `reports/baseline_metrics.csv` dan `reports/baseline_predictions.csv` |
+| [Modul 4](scripts/modul_4.py) | CSV asli dan hasil Modul 3 | `reports/model_comparison_cv.csv` dan `reports/cv_folds.csv` |
+
+Jika isi atau urutan baris CSV berubah, jalankan ulang dari baseline CPU agar prediksi pembanding dan pembagian data memakai baris yang sama. Git mengabaikan folder `data/` dan `reports/`.
 
 ### [Modul 3](notebooks/03_Loading_Data_EDA_Preprocessing.ipynb)
 
