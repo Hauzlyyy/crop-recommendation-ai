@@ -55,3 +55,9 @@ Buka notebook di VS Code dan pilih Python dari `.venv`. Jalankan semua sel dari 
 Memeriksa data, membuat grafik, lalu melatih model awal.
 
 `python scripts/modul_3.py`
+
+### [Modul 4](notebooks/04_Model_Development_Comparison_Evaluation.ipynb)
+
+Membandingkan empat model dan memilih satu dari data latihan. Jalankan Modul 3 lebih dulu.
+
+`python scripts/modul_4.py`
