@@ -61,3 +61,9 @@ Memeriksa data, membuat grafik, lalu melatih model awal.
 Membandingkan empat model dan memilih satu dari data latihan. Jalankan Modul 3 lebih dulu.
 
 `python scripts/modul_4.py`
+
+### [Modul 5](notebooks/Modul_5_Hyperparameter_Tuning_Optimization.ipynb)
+
+Mencoba beberapa pengaturan model dan membandingkan prediksinya. Jalankan Modul 4 lebih dulu.
+
+`python scripts/modul_5.py`
