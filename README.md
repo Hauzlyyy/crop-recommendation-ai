@@ -67,3 +67,9 @@ Membandingkan empat model dan memilih satu dari data latihan. Jalankan Modul 3 l
 Mencoba beberapa pengaturan model dan membandingkan prediksinya. Jalankan Modul 4 lebih dulu.
 
 `python scripts/modul_5.py`
+
+### [Modul 6](notebooks/Modul_6_Model_Finalization.ipynb)
+
+Jalankan Modul 5 lebih dulu. Latih ulang model dengan semua data, simpan di folder `models/`, lalu buka kembali dan uji prediksinya. Gunakan hanya model dari sumber tepercaya.
+
+`python scripts/modul_6.py`
